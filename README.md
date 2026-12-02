@@ -1,5 +1,5 @@
 # 💫About Me :
-### 🔭 I’m currently focusing on *Backend*
+### 🔭 I’m currently focusing on *Full Stack AI Engineering*
 ### 👯 I’m looking to collaborate on projects relating to **Backend, Cloud or Tooling**.
 ### 🌱 I’m currently mastering Effecient backends.
 
